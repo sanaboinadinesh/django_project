@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Home Section */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 80px;
+  background-color: #f8f9fa;
+}
+
+/* Left Side */
+.left-main {
+  width: 50%;
+}
+
+.name {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.developer {
+  font-size: 22px;
+  margin-top: 10px;
+  color: #555;
+}
+
+/* Icons */
+.icons {
+  margin-top: 20px;
+}
+
+.icons i {
+  font-size: 30px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* Right Side */
+.right-main {
+  width: 50%;
+  text-align: center;
+}
+
+.img-class {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #0d6efd;
+}
+
+.bi-twitter{
+    color: whitesmokke;
+}
+
+.bi-facebook{
+    color: blue;
+}
+.bi-instagram{
+    color: palevioletred;
+}
+.bi-linkedin{
+    color: blue;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left-main,
+  .right-main {
+    width: 100%;
+  }
+
+  .img-class {
+    margin-top: 30px;
+  }
+}
+
+.card{
+    border: 2px solid green;
+    height: 300px;
+    width: 300px;
+    margin-left: 80px;
+    justify-content: center;
+    border-radius: 20px;
+    background-color: whitesmoke;
+}
+.my-img{
+    height: 150px;
+    width: 150px;
+    border: 5px solid salmon;
+    border-radius: 50%;
+    margin-left: 80px;
+}
+.flex{
+    display: flex;
+    margin-top: 40px;
+    justify-content: space-evenly;
+}
+.m{
+    border:  1px solid salmon;
+    padding: 3px 11px;
+    border-radius: 20px;
+    background-color: rgb(247, 220, 220);
+    color: red;
+    font-weight: bolder;
+    display: inline-block;
+}
+.cardss{
+  border: 1px solid salmon;
+  margin-bottom: 21px;
+  width: 380px;
+  padding-left: 30px;
+  padding-top: 11px;
+  border-radius: 10px;
+}
+
+.bi-geo-alt{
+  font-size: x-large;
+  border: 1px solid salmon;
+  padding: 8px 8px;
+  border-radius: 50%;
+  background-color: lightsalmon;
+  margin-right: 5px;
+}
+.bi-telephone{
+  font-size: x-large;
+  border: 1px solid salmon;
+  padding: 8px 8px;
+  border-radius: 50%;
+  background-color: lightsalmon;
+  margin-right: 5px;
+
+}
+.bi-envelope{
+  font-size: x-large;
+  border: 1px solid salmon;
+  padding: 8px 8px;
+  border-radius: 50%;
+  background-color: lightsalmon;
+  margin-right: 5px;
+}
+.enter{
+  padding: 5px 0;
+  padding-right: 60px;
+  padding-left: 10px;
+}
+.enterr{
+  padding: 5px 0;
+  padding-right: 350px;
+  margin-top: 18px;
+  padding-left: 10px;
+}
+.enterrr{
+  margin-left: 10px;
+  padding: 5px 0;
+  padding-right: 60px;
+  padding-left: 10px;
+}
+.message{
+  padding-right: 358px;
+  padding-left: 10px;
+  padding-bottom: 80px;
+  padding-top: 10px;
+  margin-top: 18px;
+}
+.details{
+  display: flex;
+  margin-top: 50px;
+
+}
+.contact{
+  margin-left: 80px;
+}
+
+/* this is newly added */
+
+    .body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* Navbar */
+    .navbar-brand{
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* About Section */
+    .about-details{
+      padding: 40px 0;
+    }
+
+    .about-details h1{
+      font-size: 2.5rem;
+    }
+
+    /* Profile Card */
+    .profile-card{
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      min-height: 430px;
+      margin-top: 50px;
+    }
+
+    .profile-card:hover{
+      transform: translateY(-8px);
+    }
+
+    .my-img{
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #29fd0d;
+    }
+
+    .btn-contact{
+      border: 1px solid green;
+      width: 120px;
+      font-weight: bold;
+      margin: 10px auto;
+      display: block;
+    }
+
+    /* Social Icons */
+    .icons{
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      font-size: 1.3rem;
+      margin-top: 15px;
+    }
+
+    .icons i{
+      cursor: pointer;
+      color: #fd0dd5;
+    }
+
+    /* Info Cards */
+    .cards{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .cardd{
+      border: 1px solid salmon;
+      border-radius: 20px;
+      padding: 20px;
+      background-color: #fff;
+    }
+
+    .cardd i{
+      font-size: 1.5rem;
+      color: #198754;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px){
+
+      .about-details h1{
+        font-size: 2rem;
+      }
+
+      .cards{
+        grid-template-columns: 1fr;
+      }
+
+      .my-img{
+        width: 150px;
+        height: 150px;
+      }
+    }
+    .technical{
+      margin-left: 400px;
+      margin-top: 40px;
+    }
+    
